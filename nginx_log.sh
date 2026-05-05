@@ -1,0 +1,1 @@
+docker logs nginx_chronosphere_web

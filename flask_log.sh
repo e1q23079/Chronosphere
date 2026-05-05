@@ -1,0 +1,1 @@
+docker logs chronosphere_web

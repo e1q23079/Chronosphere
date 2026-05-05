@@ -1,0 +1,15 @@
+services:
+  web:
+    build:
+      context: ./app
+      dockerfile: Dockerfile
+    container_name: chronosphere_web
+  nginx:
+    build:
+      context: ./infra
+      dockerfile: Dockerfile
+    container_name: nginx_chronosphere_web
+    ports:
+      - "80:8080"
+    depends_on:
+      - web
